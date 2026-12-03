@@ -1,0 +1,12 @@
+# source file: all_known_solutions.txt, line 3
+# symmetry class symbol: -
+# source code: -02131302
+4
+1 4
+3 4
+2 3
+4 3
+2 2
+4 2
+1 1
+3 1

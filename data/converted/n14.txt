@@ -1,0 +1,32 @@
+# source file: all_known_solutions.txt, line 1532
+# symmetry class symbol: o
+# source code: o488A341BBD016767CD022C9A3559
+14
+5 14
+9 14
+9 13
+11 13
+4 12
+5 12
+2 11
+12 11
+12 10
+14 10
+1 9
+2 9
+7 8
+8 8
+7 7
+8 7
+13 6
+14 6
+1 5
+3 5
+3 4
+13 4
+10 3
+11 3
+4 2
+6 2
+6 1
+10 1

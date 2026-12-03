@@ -1,0 +1,18 @@
+# source file: all_known_solutions.txt, line 23
+# symmetry class symbol: .
+# source code: .25123506361404
+7
+3 7
+6 7
+2 6
+3 6
+4 5
+6 5
+1 4
+7 4
+4 3
+7 3
+2 2
+5 2
+1 1
+5 1

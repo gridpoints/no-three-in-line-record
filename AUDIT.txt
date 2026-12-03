@@ -1,0 +1,34 @@
+PASS 1 forbidden words
+PASS 2 size files match the data (75 size files, 5856 per-point theorems)
+PASS 3 record built
+PASS 4 axioms (propext, Classical.choice, Quot.sound only)
+
+Axioms, as Lean reports them:
+'Grid.card_le_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.isGreatest_of_achieves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.cannot_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.rowOK_iff' depends on axioms: [propext, Quot.sound]
+'Grid.noThreeInLine_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.achieves_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.achieves_of_mem_solvedSizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.max_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.solvedSizes_eq' does not depend on any axioms
+'Grid.mem_solvedSizes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.max_points_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.inLine_iff_collinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.allowedSet_iff_noThreeInLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.noKInLineFor_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.no_three_in_line_le_78' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Statements, as Lean prints them:
+Grid.max_points_record : ∀ (n : ℕ),
+  2 ≤ n ∧ n ≤ 74 ∨ n = 76 ∨ n = 78 → IsGreatest {k | ∃ S, Grid.NoThreeInLine S ∧ S.card = k} (2 * n)
+Grid.mem_solvedSizes_iff : ∀ (n : ℕ), n ∈ Grid.solvedSizes ↔ 2 ≤ n ∧ n ≤ 74 ∨ n = 76 ∨ n = 78
+@Grid.card_le_two_mul : ∀ {n : ℕ} (S : Finset (Grid.Point n)), Grid.NoThreeInLine S → S.card ≤ 2 * n
+@Grid.cannot_extend : ∀ {n : ℕ} (S : Finset (Grid.Point n)), S.card = 2 * n → ∀ p ∉ S, ¬Grid.NoThreeInLine (insert p S)
+@Grid.no_three_in_line_le_78 : ∀ {N : ℕ}, 3 ≤ N → N ≤ 78 → N ≠ 75 → N ≠ 77 → Green72.NoKInLineFor 3 N
+Grid.noKInLineFor_record : ∀ (N : ℕ), 2 ≤ N ∧ N ≤ 74 ∨ N = 76 ∨ N = 78 → Green72.NoKInLineFor 3 N
+@Grid.inLine_iff_collinear : ∀ {n : ℕ} (a b c : Grid.Point n),
+  Grid.InLine a b c ↔ Collinear ℝ {(↑↑a.1, ↑↑a.2), (↑↑b.1, ↑↑b.2), (↑↑c.1, ↑↑c.2)}
+75

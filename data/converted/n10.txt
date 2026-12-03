@@ -1,0 +1,24 @@
+# source file: all_known_solutions.txt, line 153
+# symmetry class symbol: o
+# source code: o09353478172812564609
+10
+1 10
+10 10
+4 9
+6 9
+4 8
+5 8
+8 7
+9 7
+2 6
+8 6
+3 5
+9 5
+2 4
+3 4
+6 3
+7 3
+5 2
+7 2
+1 1
+10 1

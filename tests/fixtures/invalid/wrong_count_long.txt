@@ -1,0 +1,7 @@
+# five points on the 2 by 2 grid
+2
+1 1
+1 2
+2 1
+2 2
+1 1

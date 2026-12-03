@@ -1,0 +1,2 @@
+# the empty grid: zero points, vacuously valid
+0

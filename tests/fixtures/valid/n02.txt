@@ -1,0 +1,6 @@
+# found by search; test fixture, not record data
+2
+1 1
+2 1
+1 2
+2 2

@@ -1,0 +1,10 @@
+# source file: all_known_solutions.txt, line 2
+# symmetry class symbol: x
+# source code: x010212
+3
+1 3
+2 3
+1 2
+3 2
+2 1
+3 1

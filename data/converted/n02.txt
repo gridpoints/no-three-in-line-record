@@ -1,0 +1,8 @@
+# source file: all_known_solutions.txt, line 1
+# symmetry class symbol: *
+# source code: *0101
+2
+1 2
+2 2
+1 1
+2 1

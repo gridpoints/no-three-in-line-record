@@ -1,0 +1,3 @@
+source: http://wwwhomes.uni-bielefeld.de/~achim/no3in/download/all_known_solutions
+file dated: 2026-10-28
+retrieved: 2026-11-30

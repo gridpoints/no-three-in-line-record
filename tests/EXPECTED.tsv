@@ -1,0 +1,25 @@
+fixtures/valid/n00.txt	VALID	
+fixtures/valid/n02.txt	VALID	
+fixtures/valid/n03.txt	VALID	
+fixtures/valid/n04.txt	VALID	
+fixtures/valid/n05.txt	VALID	
+fixtures/valid/n06.txt	VALID	
+fixtures/valid/n07.txt	VALID	
+fixtures/valid/n08.txt	VALID	
+fixtures/valid/n09.txt	VALID	
+fixtures/valid/n10.txt	VALID	
+fixtures/invalid/malformed_text.txt	INVALID	MALFORMED
+fixtures/invalid/malformed_three_fields.txt	INVALID	MALFORMED
+fixtures/invalid/malformed_no_size.txt	INVALID	MALFORMED
+fixtures/invalid/malformed_negative.txt	INVALID	MALFORMED
+fixtures/invalid/empty.txt	INVALID	MALFORMED
+fixtures/invalid/wrong_count_short.txt	INVALID	COUNT
+fixtures/invalid/wrong_count_long.txt	INVALID	COUNT
+fixtures/invalid/n1_single_point.txt	INVALID	COUNT
+fixtures/invalid/out_of_bounds_high.txt	INVALID	BOUNDS
+fixtures/invalid/out_of_bounds_zero.txt	INVALID	BOUNDS
+fixtures/invalid/duplicate.txt	INVALID	DUPLICATE
+fixtures/invalid/n1_duplicate.txt	INVALID	DUPLICATE
+fixtures/invalid/collinear_row.txt	INVALID	COLLINEAR
+fixtures/invalid/collinear_diagonal.txt	INVALID	COLLINEAR
+fixtures/invalid/collinear_knight.txt	INVALID	COLLINEAR
